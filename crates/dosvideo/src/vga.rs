@@ -534,10 +534,10 @@ impl Vga {
             let cc = self.gc[2];
             let dc = self.gc[7];
             let mut r = 0xFF;
-            for p in 0..4 {
+            for (p, &latch) in self.latch.iter().enumerate() {
                 if dc & (1 << p) != 0 {
                     let want = if cc & (1 << p) != 0 { 0xFF } else { 0x00 };
-                    r &= !(self.latch[p] ^ want);
+                    r &= !(latch ^ want);
                 }
             }
             Some(r)
