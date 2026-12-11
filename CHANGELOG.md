@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Require game-toolkit 0.13 (was 0.11), synthie 0.11 (was 0.8) and game-toolkit-dosaudio
+  0.1.6. `DosGame`, `run` and `SpeakerTracker` now take that game-toolkit's and synthie's types.
+
 ## [0.3.2] - 2026-11-10
 
 ### Fixed
