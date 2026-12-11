@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-11
+
 ### Changed
 
 - Require game-toolkit 0.13 (was 0.11), synthie 0.11 (was 0.8) and game-toolkit-dosaudio
@@ -143,7 +145,8 @@ First release.
 - Demos: `copper_bars`, `palette_cycling`, `modex_scroll`, `tearing_lab`, `ega_scroller`,
   `cga_showcase`, `tandy`, `hercules`, `svga`, `text_mode`, `crt_dither`, `pc_speaker`.
 
-[Unreleased]: https://github.com/sunsided/game-toolkit-dosvideo/compare/v0.3.2...HEAD
+[Unreleased]: https://github.com/sunsided/game-toolkit-dosvideo/compare/v0.4.0...HEAD
+[0.4.0]: https://github.com/sunsided/game-toolkit-dosvideo/compare/v0.3.2...v0.4.0
 [0.3.2]: https://github.com/sunsided/game-toolkit-dosvideo/compare/v0.3.1...v0.3.2
 [0.3.1]: https://github.com/sunsided/game-toolkit-dosvideo/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/sunsided/game-toolkit-dosvideo/compare/v0.2.2...v0.3.0
