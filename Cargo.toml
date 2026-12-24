@@ -25,7 +25,7 @@ semicolon_if_nothing_returned = "warn"
 uninlined_format_args = "warn"
 
 [workspace.dependencies]
-game-toolkit = "0.13"
+game-toolkit = "0.18"
 # PC speaker and the 8253 PIT (ports 40h-43h, 61h); no audio I/O.
 game-toolkit-dosaudio = { version = "0.1.6", default-features = false }
 # The crystal clock and the PIT (owned by dosaudio's `DosAudio`).

@@ -703,7 +703,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "39cab71617ae0d63f51a36d69f866391735b51691dbda63cf6f96d042b63efeb"
 dependencies = [
  "libc",
- "windows-sys 0.52.0",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
@@ -871,9 +871,9 @@ dependencies = [
 
 [[package]]
 name = "game-toolkit"
-version = "0.13.0"
+version = "0.18.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ad6b81f7e7cdf09109884ed56fb9c43cf4c06829ed0fab3e4208cd4e50c91929"
+checksum = "71e0f94a2b17bc0bf276303b7a81cfd07e63c01cbe4bec34730674ab78bcd57b"
 dependencies = [
  "anyhow",
  "game-toolkit-assets",
@@ -886,9 +886,9 @@ dependencies = [
 
 [[package]]
 name = "game-toolkit-assets"
-version = "0.13.0"
+version = "0.18.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8696cf3f3aad2b4ee3c831d0f125f6557619cf50cb7de02dc9cde3306441dfb6"
+checksum = "47abf46c0a05b0bb79f7569d4e5292d61da811e96353ca53a8bc453c73afc11a"
 dependencies = [
  "anyhow",
  "js-sys",
@@ -901,9 +901,9 @@ dependencies = [
 
 [[package]]
 name = "game-toolkit-audio"
-version = "0.13.0"
+version = "0.18.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3680a2916a8523dde265e819f46775ae577e3abf85006b8f73291d460a888b2d"
+checksum = "209e4f1d914421d0d296fd48cae9f4d9eff802c0c6a96c5b8f308f0e3c453204"
 dependencies = [
  "anyhow",
  "kira",
@@ -912,9 +912,9 @@ dependencies = [
 
 [[package]]
 name = "game-toolkit-core"
-version = "0.13.0"
+version = "0.18.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "dcb89b9beb9d6b984874564a620556003965086e0c30c46b28df0a52a487b973"
+checksum = "2ab7410c1c5e80f53ccb502323518f29b570f79882c33a77af8eba5a7cfc658a"
 dependencies = [
  "anyhow",
  "game-toolkit-assets",
@@ -963,9 +963,9 @@ dependencies = [
 
 [[package]]
 name = "game-toolkit-gfx"
-version = "0.13.0"
+version = "0.18.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "53b614c3a3a30a6f57856ba8f28ae269ae146480ed13749c61b0900a05eace4e"
+checksum = "6c3c42212e169e8d9eb71a712907a45d48e8d34f30134f59c63f6beba274a5e0"
 dependencies = [
  "anyhow",
  "bytemuck",
@@ -980,9 +980,9 @@ dependencies = [
 
 [[package]]
 name = "game-toolkit-input"
-version = "0.13.0"
+version = "0.18.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "304810f4e9c719746251d4c844017026b87ac9696df0b42bcac4a40441489bc1"
+checksum = "5b074d62e348cc7955a9e67c4aea7b05610c58671bf92843300f02c83eab546e"
 dependencies = [
  "gilrs",
  "log",
@@ -2641,7 +2641,7 @@ dependencies = [
  "errno",
  "libc",
  "linux-raw-sys 0.12.1",
- "windows-sys 0.52.0",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
@@ -3692,7 +3692,7 @@ version = "0.1.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c2a7b1c03c876122aa43f3020e6c3c3ee5c05081c9a00739faf7503aeba10d22"
 dependencies = [
- "windows-sys 0.52.0",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
